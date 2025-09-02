@@ -42,7 +42,8 @@
 ### 새로고침
 <div align="center" style="margin: 20px 0;">
   <h4 style="color: #e74c3c; margin-bottom: 10px;">🔴 Before</h4>
-  <img src="uploads/824fd552753c85634b46807c4b1ec64d/Adobe_Express_-_새로고침_최종__online-video-cutter.com_.gif" width="60%" style="border-radius: 8px; margin-bottom: 30px;" />
+  <img src="https://github.com/user-attachments/assets/72cb41a6-64fd-4656-bf8b-4dc7b5384ea1" width="60%" style="border-radius: 8px; margin-bottom: 30px;" />
+
 
 <h4 style="color: #27ae60; margin-bottom: 10px;">🟢 After</h4>
 <img src="uploads/f9ec032c79d52d8095571e05860c3fe0/Adobe_Express_-_새로고침__online-video-cutter.com_.gif" width="60%" style="border-radius: 8px;" />
