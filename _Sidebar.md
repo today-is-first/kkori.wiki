@@ -6,4 +6,4 @@
 
 - ### [가져오기 기능 고도화](https://github.com/today-is-first/kkori/wiki/%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0-%EA%B8%B0%EB%8A%A5-%EA%B3%A0%EB%8F%84%ED%99%94)
 
-- ### [Core Web Vital 개선하기](https://github.com/today-is-first/kkori/wiki/Web-Core-Vital-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0)
+- ### [Core Web Vital 개선하기](https://github.com/today-is-first/kkori/wiki/Core-Web-Vital-%EA%B0%9C%EC%84%A0%EA%B8%B0)
