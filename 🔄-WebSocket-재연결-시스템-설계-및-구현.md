@@ -64,7 +64,7 @@
   <img src="https://github.com/user-attachments/assets/4c903114-7303-4be9-afb9-94bdc44e8d6d" width="60%" style="border-radius: 8px; margin-bottom: 30px;" />
 
 <h4 style="color: #27ae60; margin-bottom: 10px;">🟢 After</h4>
-<img src="uploads/5a0c0f2ecfcdf7f786f83f8910d2aed4/Adobe_Express_-_중복_탭__online-video-cutter.com_.gif" width="60%" style="border-radius: 8px;" />
+<img src="https://github.com/user-attachments/assets/ed421d77-1d34-4f1e-b0a4-a957d6c6eb92" width="60%" style="border-radius: 8px;" />
 </div>
 
 
