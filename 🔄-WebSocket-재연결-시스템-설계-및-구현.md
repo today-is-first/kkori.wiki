@@ -10,9 +10,15 @@
 
 ## 🎯 고민: 재연결 시 상태 복구 문제    
 
-<img src="uploads/aa7a963139e2b257099bae2eefaedf29/기존_플로우차트.png" width="80%" />
+<img width="1849" height="1253" alt="1" src="" />
+<img width="1856" height="850" alt="2" src="" />
+<img width="1849" height="1365" alt="3" src="" />
+<img width="1849" height="1275" alt="4" src="" />
 
-<img src="uploads/a5b88efa4791e7bca500b97537d4210d/기존_로직.png" width="80%" />
+
+<img src="https://github.com/user-attachments/assets/ba1e2245-83d3-4fdd-9a92-2c4eb6799b98" width="80%" />
+
+<img src="https://github.com/user-attachments/assets/0ad25900-babe-4122-b6cb-726fdf017e81" width="80%" />
 
 사용자가 **새로고침, 네트워크 장애, 새 탭 접근** 등으로 재접속했을 때 **"어디까지 진행했는지"** 알려줘야 면접을 이어갈 수 있습니다.
 
@@ -24,9 +30,9 @@
 
 ## 🛠️ 해결 방법    
 
-<img src="uploads/94f5a1a7c289a927c1185c3be78c52a3/개선_플로우차트.png" width="80%" />
+<img src="https://github.com/user-attachments/assets/46b6b8a3-2413-4289-8e48-56f6f1c17968" width="80%" />
 
-<img src="uploads/e7c48d88a0d203f0c7cc4184f19ebc79/개선_로직.png" width="80%" />
+<img src="https://github.com/user-attachments/assets/ca535bcc-26ad-4217-9cfa-689dfb2c24bc" width="80%" />
 
 ### 1. 사용자 상태 저장소
 - 각 사용자의 **마지막 중요 이벤트**를 메모리에 저장
