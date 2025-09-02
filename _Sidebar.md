@@ -22,3 +22,4 @@
 - [소잃고 폴더 구조 고치기](https://github.com/today-is-first/kkori/wiki/%EC%86%8C%EC%9E%89%EA%B3%A0-%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0-%EA%B3%A0%EC%B9%98%EA%B8%B0)
 - [이번 플젝에 TDD를 도입해볼까?](https://github.com/today-is-first/kkori/wiki/%EC%9D%B4%EB%B2%88-%ED%94%8C%EC%A0%9D%EC%97%90-TDD%EB%A5%BC-%EB%8F%84%EC%9E%85%ED%95%B4%EB%B3%BC%EA%B9%8C%3F)
 - [추상화는 한 끗 차이](https://github.com/today-is-first/kkori/wiki/%EC%B6%94%EC%83%81%ED%99%94%EB%8A%94-%ED%95%9C-%EB%81%97-%EC%B0%A8%EC%9D%B4)
+- [면접 세션 재연결 전략](https://github.com/today-is-first/kkori/wiki/%EB%A9%B4%EC%A0%91-%EC%84%B8%EC%85%98-%EC%9E%AC%EC%97%B0%EA%B2%B0-%EC%A0%84%EB%9E%B5)
