@@ -10,12 +10,6 @@
 
 ## 🎯 고민: 재연결 시 상태 복구 문제    
 
-<img width="1849" height="1253" alt="1" src="" />
-<img width="1856" height="850" alt="2" src="" />
-<img width="1849" height="1365" alt="3" src="" />
-<img width="1849" height="1275" alt="4" src="" />
-
-
 <img src="https://github.com/user-attachments/assets/ba1e2245-83d3-4fdd-9a92-2c4eb6799b98" width="80%" />
 
 <img src="https://github.com/user-attachments/assets/0ad25900-babe-4122-b6cb-726fdf017e81" width="80%" />
