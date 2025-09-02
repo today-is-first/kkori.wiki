@@ -46,13 +46,15 @@
 
 
 <h4 style="color: #27ae60; margin-bottom: 10px;">🟢 After</h4>
-<img src="uploads/f9ec032c79d52d8095571e05860c3fe0/Adobe_Express_-_새로고침__online-video-cutter.com_.gif" width="60%" style="border-radius: 8px;" />
+<img src="https://github.com/user-attachments/assets/9dd94247-2c21-400a-bd0f-e0a1941103e7" width="60%" style="border-radius: 8px;" />
 </div>
+
+
 
 ### 네트워크 변경
 <div align="center" style="margin: 20px 0;">
   <h4 style="color: #e74c3c; margin-bottom: 10px;">🔴 Before</h4>
-  <img src="uploads/030119432ec7600ce000cd66ab7e98bf/Adobe_Express_-_네트워크_변경_최종.gif" width="60%" style="border-radius: 8px; margin-bottom: 30px;" />
+  <img src="https://github.com/user-attachments/assets/c31bf2d5-5df6-4140-af2b-28352de32fdb" width="60%" style="border-radius: 8px; margin-bottom: 30px;" />
 
 <h4 style="color: #27ae60; margin-bottom: 10px;">🟢 After</h4>
 <img src="uploads/36dfd84ef2bb551a100b4b3bfe4db0aa/Adobe_Express_-_네트워크_변경__online-video-cutter.com_.gif" width="60%" style="border-radius: 8px;" />
