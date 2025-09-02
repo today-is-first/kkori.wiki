@@ -7,7 +7,6 @@
 - ### [Core Web Vital 개선하기](https://github.com/today-is-first/kkori/wiki/Core-Web-Vital-%EA%B0%9C%EC%84%A0%EA%B8%B0)
 
 <br/>
-<br/>
 
 # 이찬의 WIKI
 
@@ -39,6 +38,8 @@
 ## 🔐 인증 / 로그인
 
 - [[당신이 로그인을 구현할 때 반드시 알아야하는 것들]]
+
+<br/>
 
 ## 🔌 웹소켓 재연결
 
