@@ -57,8 +57,11 @@
   <img src="https://github.com/user-attachments/assets/c31bf2d5-5df6-4140-af2b-28352de32fdb" width="60%" style="border-radius: 8px; margin-bottom: 30px;" />
 
 <h4 style="color: #27ae60; margin-bottom: 10px;">🟢 After</h4>
-<img src="uploads/36dfd84ef2bb551a100b4b3bfe4db0aa/Adobe_Express_-_네트워크_변경__online-video-cutter.com_.gif" width="60%" style="border-radius: 8px;" />
+<img src="https://github.com/user-attachments/assets/62b78b8f-c840-43b8-874a-182de44f10f0" width="60%" style="border-radius: 8px;" />
 </div>
+
+
+
 
 ### 중복 탭 접근
 <div align="center" style="margin: 20px 0;">
