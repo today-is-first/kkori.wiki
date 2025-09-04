@@ -8,6 +8,8 @@
 
 - ### [Core Web Vital 개선하기](https://github.com/today-is-first/kkori/wiki/Core-Web-Vital-%EA%B0%9C%EC%84%A0%EA%B8%B0)
 
+- ### [[언마운트 리마운트 시 미디어 스트림 끊김 현상 해결]]
+
 ---
 
 ## 📑 이찬의 Wiki
