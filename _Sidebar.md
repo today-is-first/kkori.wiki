@@ -15,7 +15,7 @@
 - [Core Web Vital 개선기](https://github.com/today-is-first/kkori/wiki/Core-Web-Vital-%EA%B0%9C%EC%84%A0%EA%B8%B0)
 - [언마운트/리마운트 시 미디어 스트림 끊김 현상 해결](https://github.com/today-is-first/kkori/wiki/%EC%96%B8%EB%A7%88%EC%9A%B4%ED%8A%B8-%EB%A6%AC%EB%A7%88%EC%9A%B4%ED%8A%B8-%EC%8B%9C-%EB%AF%B8%EB%94%94%EC%96%B4-%EC%8A%A4%ED%8A%B8%EB%A6%BC-%EB%81%8A%EA%B9%80-%ED%98%84%EC%83%81-%ED%95%B4%EA%B2%B0)
 - [면접 세션 재연결 전략](https://github.com/today-is-first/kkori/wiki/%EB%A9%B4%EC%A0%91-%EC%84%B8%EC%85%98-%EC%9E%AC%EC%97%B0%EA%B2%B0-%EC%A0%84%EB%9E%B5)
-- [당신이 로그인을 구현할 때 반드시 알아야하는 것들](https://github.com/today-is-first/kkori/wiki/%EB%8B%B9%EC%8B%A0%EC%9D%B4-%EB%A1%9C%EA%B7%B8%EC%9D%B8%EC%9D%84-%EA%B5%AC%ED%98%84%ED%95%A0-%EB%95%8C-%EB%B0%98%EB%93%9C%EC%8B%9C-%EC%95%8C%EC%95%84%EC%95%BC...)
+- [당신이 로그인을 구현할 때 반드시 알아야하는 것들](https://github.com/today-is-first/kkori/wiki/%EB%8B%B9%EC%8B%A0%EC%9D%B4-%EB%A1%9C%EA%B7%B8%EC%9D%B8%EC%9D%84-%EA%B5%AC%ED%98%84%ED%95%A0-%EB%95%8C-%EB%B0%98%EB%93%9C%EC%8B%9C-%EC%95%8C%EC%95%84%EC%95%BC%ED%95%98%EB%8A%94-%EA%B2%83%EB%93%A4)
 - [북마크 하나에도 스키마 설계가 필요하다고요?](https://github.com/today-is-first/kkori/wiki/%EB%B6%81%EB%A7%88%ED%81%AC-%ED%95%98%EB%82%98%EC%97%90%EB%8F%84-%EC%8A%A4%ED%82%A4%EB%A7%88-%EC%84%A4%EA%B3%84%EA%B0%80-%ED%95%84%EC%9A%94%ED%95%98%EB%8B%A4...)
 - [소잃고 폴더 구조 고치기](https://github.com/today-is-first/kkori/wiki/%EC%86%8C%EC%9E%89%EA%B3%A0-%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0-%EA%B3%A0%EC%B9%98%EA%B8%B0)
 - [이번 플젝에 TDD를 도입해볼까?](https://github.com/today-is-first/kkori/wiki/%EC%9D%B4%EB%B2%88-%ED%94%8C%EC%A0%9D%EC%97%90-TDD%EB%A5%BC-%EB%8F%84%EC%9E%85%ED%95%B4%EB%B3%BC%EA%B9%8C%3F)
